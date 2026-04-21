@@ -78,6 +78,12 @@ export default function App() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             viewport={{ once: true }}
             className="mb-6 md:mb-8"
+            style={{
+              padding: isMobile ? '2rem' : '3rem',
+              backgroundColor: 'rgba(245, 245, 245, 0.9)',
+              borderRadius: '24px',
+              border: '1px solid rgba(224, 224, 224, 0.9)'
+            }}
           >
             <img
               src={logo}
@@ -920,15 +926,25 @@ export default function App() {
             viewport={{ once: true }}
             className="text-center space-y-6"
           >
-            <img
-              src={logo}
-              alt="Interacción México"
+            <div
               style={{
-                width: isMobile ? '200px' : '350px',
-                height: 'auto',
-                margin: '0 auto'
+                display: 'inline-block',
+                padding: isMobile ? '1.5rem' : '2.5rem',
+                backgroundColor: 'rgba(245, 245, 245, 0.9)',
+                borderRadius: '20px',
+                border: '1px solid rgba(224, 224, 224, 0.9)'
               }}
-            />
+            >
+              <img
+                src={logo}
+                alt="Interacción México"
+                style={{
+                  width: isMobile ? '200px' : '350px',
+                  height: 'auto',
+                  display: 'block'
+                }}
+              />
+            </div>
             <p
               className="text-gray-400"
               style={{

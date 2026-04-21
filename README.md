@@ -1,7 +1,7 @@
 
-  # Minimalist Apple-style Slide Design
+  # Landing Interacción
 
-  This is a code bundle for Minimalist Apple-style Slide Design. The original project is available at https://www.figma.com/design/cALSTykimYxI6grvd4Ffxy/Minimalist-Apple-style-Slide-Design.
+  This is a code bundle for Landing Interacción. The original project is available at https://www.figma.com/design/cALSTykimYxI6grvd4Ffxy/Landing-Interacci%C3%B3n.
 
   ## Running the code
 
